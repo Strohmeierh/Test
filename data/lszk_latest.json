@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T23:25:56+00:00",
+  "fetched_at_utc": "2026-12-07T04:27:08+00:00",
   "station_last_received_utc": "2026-12-06T06:05:09+00:00",
   "device_token": "411b7945460c42848a14d053bb7c03c0",
   "current": {
@@ -8,32 +8,32 @@
       {
         "date": "2026-12-07",
         "morning": {
-          "weatherCode": 2,
-          "weatherDesc": "Mostly Sunny",
+          "weatherCode": 1,
+          "weatherDesc": "Sunny",
           "weatherIconUrl": "https://s3.amazonaws.com/static.weatherlink.com/images/forecast/Sunny.png",
           "temp": -1,
           "chanceofrain": 0,
           "rainInInches": 0.0
         },
         "afternoon": {
-          "weatherCode": 1,
-          "weatherDesc": "Sunny",
+          "weatherCode": 2,
+          "weatherDesc": "Mostly Sunny",
           "weatherIconUrl": "https://s3.amazonaws.com/static.weatherlink.com/images/forecast/Sunny.png",
           "temp": -2,
           "chanceofrain": 0,
           "rainInInches": 0.0
         },
         "evening": {
-          "weatherCode": 2,
-          "weatherDesc": "Mostly Clear",
+          "weatherCode": 1,
+          "weatherDesc": "Clear",
           "weatherIconUrl": "https://s3.amazonaws.com/static.weatherlink.com/images/forecast/Clear.png",
           "temp": -4,
           "chanceofrain": 0,
           "rainInInches": 0.0
         },
         "night": {
-          "weatherCode": 11,
-          "weatherDesc": "Broken Clouds",
+          "weatherCode": 13,
+          "weatherDesc": "Cloudy",
           "weatherIconUrl": "https://s3.amazonaws.com/static.weatherlink.com/images/forecast/Cloudy.png",
           "temp": -4,
           "chanceofrain": 0,
@@ -52,12 +52,12 @@
     "temperatureFeelLike": null,
     "temperature": "0",
     "hiTemp": "-2",
-    "hiTempDate": 1796515016218,
+    "hiTempDate": 1796601368267,
     "loTemp": "-68",
-    "loTempDate": 1796519876218,
+    "loTempDate": 1796606228267,
     "wind": "0",
     "gust": "3",
-    "gustAt": 1796512316218,
+    "gustAt": 1796598668267,
     "humidity": "0",
     "rain": "0.0",
     "seasonalRain": "642.8",
